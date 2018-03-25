@@ -1,4 +1,4 @@
-<div id="app"></div>
+`<div id="app"></div>
   <script type="text/babel">
     class RandomBox extends React.Component {
       render() {
@@ -23,3 +23,4 @@
 
     ReactDOM.render(<RandomBox />, document.getElementById('app'));
   </script>
+`
